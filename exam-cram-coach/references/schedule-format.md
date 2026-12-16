@@ -72,7 +72,9 @@ The details that matter:
 
 ## Practice days: the set overview
 
-Once teaching is done (usually the last day or two), the day becomes a run of practice sets, one per topic group. Before the first set, show a short overview table in the chat, then put the same plan on the Schedule tab:
+The days run in this order: all the teaching blocks first (block practice = the course's own problems), then a review block on Exam Notes, then practice days with exam-style sets, then exam morning. Never put exam-style MCQ sets or cases inside the teaching days.
+
+Once teaching and review are done (usually the last day or two), the day becomes a run of practice sets, one per topic group. Before the first set, show a short overview table in the chat, then put the same plan on the Schedule tab:
 
 | Set | Topic | Time |
 | --- | --- | --- |

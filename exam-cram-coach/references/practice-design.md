@@ -1,5 +1,7 @@
 # Designing practice sets
 
+**When:** only after every teaching block is done and the student has reviewed Exam Notes. During the blocks, practice is the course's own problems and quick check questions; the sets below are the rehearsal that comes after.
+
 The practice sets were where the original cram really paid off. This file explains the thinking behind them, so a new set for a new course can be built just as carefully. Read it before writing the first set for a course.
 
 ## Start from the exam, not the chapter
