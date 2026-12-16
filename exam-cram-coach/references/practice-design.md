@@ -10,7 +10,19 @@ A practice set is a small rehearsal of the real exam. Before writing one, look a
 - **Match the weighting and the style.** If short answers are worth most of the marks, give them the most time. If the instructor's questions always end with "what's the effect on the ratio?", end yours that way too. If past exams reuse one scenario for several parts, do that.
 - **Match what's likely.** Weight the topics the course team flagged. Skip formats the exam has ruled out (e.g. "you won't prepare the direct method"), and don't set a case on the topic that was already the midterm's case.
 
-## Why three parts, in this order
+## As many parts as the exam has, sized like the exam
+
+A set has one **part per kind of question on the exam**, labelled Part A, Part B, Part C… in the order the student should do them. The number of parts and the number of questions in each come from the exam itself:
+
+- **Exam is MCQ, short answers and a case** → three parts: A (MCQ quiz), B (calculation or short answer), C (mini case).
+- **Exam is only MCQ** → the set is **only MCQ**, and a lot more of them: 20–30 per set instead of 8–10, so the practice volume matches what the exam demands. No calculations or cases the exam won't ask for.
+- **Exam is only a case or only essays** → the set is cases or essays: e.g. Part A a full timed case, Part B a second, shorter one aimed at last time's mistakes.
+- **Exam has other formats** (data interpretation, diagrams, problem sets, oral questions) → a part for each, in the exam's proportions.
+- **Weight by marks.** If MCQs are 50% of the exam and short answers 30%, the set spends roughly that share of its time on each.
+
+Present each set the same way: one line saying what's in it, then **Part A** as an interactive quiz card (with its flashcard view available), then **Part B**, **Part C** and so on, each with a time guide, typed answers posted back for marking.
+
+## Why the parts go in this order
 
 Each part tests a different skill, and the order warms the student up.
 

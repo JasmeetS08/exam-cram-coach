@@ -58,6 +58,7 @@ Create one study doc as a Claude Doc with **real, separate tabs**: each section 
   > **Listen** (the lesson) → **Worked examples** → **Practice** → **Notes from mistakes**
 - Put breaks, meals and fixed commitments in the timetable, and a stop time that protects sleep. Add a short **"Behind?"** line naming what to drop first; never drop the mistake review.
 - When a day is finished, collapse it to one line in the Schedule tab ("Sunday: done, Ch 6–7") so the tab only shows what's ahead.
+- **Show the schedule in the chat first** (a short table), the first time and whenever a day is re-planned, then write it to the tab. A block can be split into parts (2A, 2B) when a topic has two halves. On practice days, open with a Set · Topic · Time overview table.
 - **Use the exact layout in `references/schedule-format.md`**: a heading per day, numbered blocks each with its own Time · Step · What table, bold one-liners for breaks and meals, a stop line and a "Behind?" line. The student asked for this layout specifically; read it before writing the schedule.
 - **Priorities:** topics the instructor flagged; content after the midterm; technical, one-right-answer material first (it's the safest marks); one or two full cases, not many.
 - **Time-box practice:** if a problem runs 15 minutes past its slot, stop, show the solution, log the mistake and move on.
@@ -73,7 +74,7 @@ When the student asks a side question mid-block, answer it briefly and get back 
 
 ## Step 5: Practice sets
 
-Run one practice set per topic once the teaching is done. A set is a small rehearsal of the real exam, so its parts copy the exam's own format: read `references/practice-design.md` before writing the first set for a course, because it explains why each part exists and how to build questions that are as good as the originals. For an exam with MCQs, short answers and a case, a set has three parts (drop or swap a part when the exam doesn't have it):
+Run one practice set per topic once the teaching is done. A set is a small rehearsal of the real exam, so its parts copy the exam's own format: read `references/practice-design.md` before writing the first set for a course, because it explains why each part exists and how to build questions that are as good as the originals. A set has as many parts as the exam has kinds of question, sized like the exam: an MCQ-only exam gets MCQ-only sets with 20–30 questions each; a case-only exam gets cases. For an exam with MCQs, short answers and a case, a set has three parts:
 
 - **A. MCQs** as an interactive quiz card in the chat, built to the student's test-bank rules in `references/mcq-rules.md`. These rules are the student's own; follow them every time.
 - **B. Calculation or short answer**, typed and posted back for marking. For quantitative courses: the same scenario done several ways (e.g. two methods, two systems), parts whose answers carry forward into the next part, and a ratio or interpretation as the last part. For conceptual courses: "explain two…", "apply X to this scenario", "compare A and B".

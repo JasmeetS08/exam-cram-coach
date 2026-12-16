@@ -19,7 +19,7 @@ These are the student's own rules. Follow them for every MCQ set.
 
 ## Building the set
 
-- 8–10 questions per topic set, plus a final mixed set across all topics.
+- Size the set to the exam: 8–10 questions per topic set when MCQs share the exam with other parts; 20–30 when the exam is mostly or only MCQ. Finish with a mixed set across all topics.
 - Draw the traps from the student's own logged mistakes. A question that targets a past mistake can say so in its feedback ("that was Sunday's write-off mistake").
 - Check every calculation with code before showing the set.
 - Each question gets a short explanation: why the answer is right, and what the main wrong option was mixing up. When the student only got it with the hint, they'll say so; treat that as a miss.

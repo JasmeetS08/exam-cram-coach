@@ -51,6 +51,18 @@ Behind? Cut X first, then shorten Y. Never skip the mistake review.
 The details that matter:
 
 - **Blocks are numbered in order through the day** (Block 1, 2, 3 …) and each has its own heading and its own **Time · Step · What** table.
+- **A block can have parts.** When a topic has two distinct halves, split the block into A and B inside the same table, each with its own lesson and practice, and one Notes step at the end. For example, "Block 2: Ch 6 · Receivables and ratios":
+
+  | Time | Step | What |
+  | --- | --- | --- |
+  | 9:30–9:55 | Listen (2A) | Why sell on credit; allowance vs direct write-off; the 3 entries |
+  | 9:55–10:15 | Worked example | 7. Receivables, including the debit-balance trap |
+  | 10:15–11:15 | Practice | AP6-5A, AP6-7A |
+  | 11:15–11:30 | Listen (2B) | Current ratio, quick ratio, A/R turnover, collection period |
+  | 11:30–12:00 | Practice | AP6-14A |
+  | 12:00–12:15 | Notes | Mistakes from Blocks 1–2 |
+
+  Use as many parts as the topic needs (A, B, C…); keep it to one part when the topic is one idea.
 - **Steps follow the method**: Listen (with a lesson ID like 2A, 2B for sub-lessons) → Worked example (naming the tab, linked) → Practice (naming the exact problems or set) → Notes (mistakes). Practice-set blocks use Timed set → Marking → Notes; a case block uses Timed case → Marking.
 - **The "What" column is specific**: the actual topics of the lesson, the actual tab, the actual problem numbers. "Practice" alone is useless; "AP6-5A, AP6-7A" is useful.
 - **Everything that isn't a block gets its own bold one-liner** with its time: breaks, meals, meetings, wake-up routine, a quick reset.
@@ -58,9 +70,28 @@ The details that matter:
 - **A "Behind?" line** naming what to cut first. The mistake review is never cut.
 - Clock times assume the student's real pace; lessons ~20 minutes, worked examples 10–20, practice 30–60, notes 10, breaks 10–15, meals 30–45.
 
+## Practice days: the set overview
+
+Once teaching is done (usually the last day or two), the day becomes a run of practice sets, one per topic group. Before the first set, show a short overview table in the chat, then put the same plan on the Schedule tab:
+
+| Set | Topic | Time |
+| --- | --- | --- |
+| 1 | **Ch 7 Inventory** (the course team's biggest flag) | 4:05–5:05 |
+| 2 | Ch 6 Cash, bank recs, receivables | 5:05–6:05 |
+| 3 | Ch 4 Revenue + Ch 3 Adjustments | 6:05–7:05 |
+| — | Dinner | 7:05–7:50 |
+| 4 | Ch 5 Cash flows | 7:50–8:50 |
+| — | Mistake review, summary sheet, recall | 8:50–10:20 |
+
+Order the sets by priority (what the instructor flagged and what the student is weakest on first), group small related topics into one set, and put meals and the final mistake review in as their own rows. Under the table, say in one line what each set contains (its parts, see `practice-design.md`) and that mistakes go to Exam Notes after each set.
+
+## Show it in the chat first
+
+The first time a schedule is made, and whenever a day is re-planned, **lay it out in the chat first** as a short table (time and block, or set and topic) so the student can react. Then write it to the Study Schedule tab in the full layout above. After that, small changes go straight to the tab with a one-line note in the chat of what changed.
+
 ## When the schedule is written and changed
 
-- **First session:** right when the chat opens, after reading the course files, lay out the remaining days as topic outlines and time today in full.
+- **First session:** right when the chat opens, after reading the course files, lay out the remaining days as topic outlines and time today in full (in the chat first, then on the tab).
 - **End of every day:** a quick check-in on what felt weak, then time tomorrow in full around that, and collapse today to one line.
 - **Mid-day restart:** when the student says "we're starting at 10:15" or "it's 1 pm now", re-time the rest of the day on the spot, cut the lowest-priority items (and say which), note in one line what's already done today, and keep the same layout.
 - **Student asks for a change** ("make Sunday smaller", "add MCQs", "replace Stellar with a technical set"): edit the tab directly and say in one line what changed.
