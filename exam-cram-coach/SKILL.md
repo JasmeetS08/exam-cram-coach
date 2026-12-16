@@ -43,7 +43,7 @@ Do this in the very first session, before planning anything.
 
 ## Step 2: Build the study doc
 
-Create one study doc (a Claude Doc with tabs when the session offers the Docs type). This was the most useful thing in the original cram, so build it properly. See `references/study-doc.md` for the full structure. In short:
+Create one study doc as a Claude Doc with **real, separate tabs**: each section below is its own tab in the doc's tab list, not a heading inside one long page. The student moves between tabs while studying, so this matters. Create the tabs when the doc is born, or add them right after. Only if the session has no Docs type, fall back to the closest thing that has separate pages, and say so. This doc was the most useful thing in the original cram, so build it properly. See `references/study-doc.md` for the full structure. In short:
 
 - **Start Here**: how to use the doc and the running example in one paragraph.
 - **Study Schedule**: the plan (Step 3).

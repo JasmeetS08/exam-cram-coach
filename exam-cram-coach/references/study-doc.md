@@ -15,6 +15,8 @@ Make the numbers simple and consistent, and check that they tie (balance sheet b
 
 ## Tabs, in order
 
+Every item below is a **separate tab** in the doc (the tab list the student clicks between), not a section heading inside one page. Read the Docs guide's tabs topic before building, create all the planned tabs in the birth call where possible, and put them in this order. Add new tabs (a practice tab, a new topic) as the cram goes on rather than appending to an existing tab.
+
 1. **Start Here**: one paragraph on the running example and how to use the doc (lesson in chat, then the topic tab, then practice, then Exam Notes).
 2. **Study Schedule**: today and tomorrow in timed blocks, the remaining days as topic lists, past days collapsed to one line each, and a "Behind?" line.
 3. **Exam Notes**: see `exam-notes.md`. It sits near the top because the student rereads it most.
