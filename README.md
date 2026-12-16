@@ -14,7 +14,7 @@ It works for any course and tailors itself to the subject: worked numbers for qu
 
 ## Install
 
-**Claude.ai or the Claude app:** download [`exam-cram-coach.skill`](exam-cram-coach.skill) and upload it where you manage your skills (Settings → Capabilities → Skills), if your plan and organization allow custom skills.
+**Claude.ai or the Claude app:** download [`exam-cram-coach.skill`](exam-cram-coach.skill) and upload it where you manage your skills in Claude, if your plan and organization allow custom skills.
 
 **Claude Code:** copy the `exam-cram-coach/` folder into `~/.claude/skills/` (or your project's `.claude/skills/`).
 
