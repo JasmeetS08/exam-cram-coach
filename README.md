@@ -31,6 +31,7 @@ exam-cram-coach/
 ├── SKILL.md                     the playbook
 └── references/
     ├── study-doc.md             the study doc and the running example
+    ├── schedule-format.md       the Study Schedule layout
     ├── exam-notes.md            how mistakes are logged
     ├── practice-design.md       how practice sets are built
     ├── mcq-rules.md             the MCQ rules

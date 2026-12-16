@@ -45,11 +45,10 @@ Do this in the very first session, before planning anything.
 
 Create one study doc as a Claude Doc with **real, separate tabs**: each section below is its own tab in the doc's tab list, not a heading inside one long page. The student moves between tabs while studying, so this matters. Create the tabs when the doc is born, or add them right after. Only if the session has no Docs type, fall back to the closest thing that has separate pages, and say so. This doc was the most useful thing in the original cram, so build it properly. See `references/study-doc.md` for the full structure. In short:
 
-- **Start Here**: how to use the doc and the running example in one paragraph.
-- **Study Schedule**: the plan (Step 3).
-- **Exam Notes**: rules plus the student's mistakes, added after every block and practice set (`references/exam-notes.md`).
-- **One tab per topic**, all built on the same running example and in course order, each showing the topic worked through on that example, with numbers traced back to earlier tabs.
-- **Practice tabs** where useful (a worked practice case, a second small example).
+- **One example carries everything.** The doc tells one story (one company, one situation) with full data up front, and every topic happens inside it, with every number traced and tying across tabs. The example can be the course's own (a case or scenario the exam is built around: then tailor every tab to it), the chat's own invention (as with Maya's Bikes), or both. Choose what will serve this course best.
+- **Tabs follow the example's natural order, not necessarily the chapters.** Maya's tabs went in "the order an accountant works" (opening balance sheet → events → entries → adjustments → … → cash flows → ratios). Chapter-by-chapter is fine when it's genuinely clearest. This is the chat's call.
+- **Fixed tabs at the top:** Start Here (the example, a linked table of every tab with its chapter and study day, how to use the doc), Study Schedule (`references/schedule-format.md`), Exam Notes (`references/exam-notes.md`).
+- **Content tabs**, numbered in reading order, each teaching its topic through the example; **practice tabs** named after the tab they support ("10a. Cash Flow Practice"); a practice case tab if the course has cases.
 
 ## Step 3: The schedule
 
@@ -59,6 +58,7 @@ Create one study doc as a Claude Doc with **real, separate tabs**: each section 
   > **Listen** (the lesson) → **Worked examples** → **Practice** → **Notes from mistakes**
 - Put breaks, meals and fixed commitments in the timetable, and a stop time that protects sleep. Add a short **"Behind?"** line naming what to drop first; never drop the mistake review.
 - When a day is finished, collapse it to one line in the Schedule tab ("Sunday: done, Ch 6–7") so the tab only shows what's ahead.
+- **Use the exact layout in `references/schedule-format.md`**: a heading per day, numbered blocks each with its own Time · Step · What table, bold one-liners for breaks and meals, a stop line and a "Behind?" line. The student asked for this layout specifically; read it before writing the schedule.
 - **Priorities:** topics the instructor flagged; content after the midterm; technical, one-right-answer material first (it's the safest marks); one or two full cases, not many.
 - **Time-box practice:** if a problem runs 15 minutes past its slot, stop, show the solution, log the mistake and move on.
 
@@ -101,7 +101,8 @@ Casual and direct, like a sharp friend who knows the course. Be honest about wha
 
 ## Reference files
 
-- `references/study-doc.md`: the study doc's tabs and how to build the running example. Read before creating the doc.
+- `references/study-doc.md`: how the original study doc was built (the running example, where it comes from, the tabs, Start Here). Read before creating the doc.
+- `references/schedule-format.md`: the exact Study Schedule layout and when it's written and changed. Read before writing any schedule.
 - `references/exam-notes.md`: how to write Exam Notes entries and mistake lists. Read before the first notes entry.
 - `references/practice-design.md`: the thinking behind practice sets (match the exam, why MCQ then short answer then case, every number on purpose, aim at past mistakes). Read before writing the first set for a course.
 - `references/mcq-rules.md`: the student's MCQ rules and how to build the quiz card. Read before every MCQ set.
