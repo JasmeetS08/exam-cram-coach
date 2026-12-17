@@ -1,27 +1,75 @@
 # Exam Notes
 
-The Exam Notes tab is what the student rereads on the last evening and exam morning. Add to it after **every** block and **every** practice set, without being asked.
+Exam Notes is its own tab in the study doc, placed near the top (right after Start Here and Study Schedule), because it's the tab the student rereads most: during review, the last evening, and exam morning. In the original cram it replaced an earlier "Cheat Sheet" tab, and notes the student had asked for inside a content tab were moved here, so that **everything to reread lives in one place**. Keep it that way: never scatter notes into the content tabs.
 
-## Each block's section
+## When to write it
+
+- **After every block, without being asked.** As soon as a block's practice is marked, add that block's section. Don't wait for the end of the day.
+- **After every practice set** (MCQs, short answer, case), add that set's mistakes.
+- **When the student learns something worth keeping mid-chat** (a tip from the TA, a confusion that finally clicked), add it to the right section.
+- Tell the student in one line that the notes are added. Don't paste the notes into the chat.
+
+## The overall layout
 
 ```
-## Block N: Topic
+# Exam Notes
+One line on how the tab works ("One section per block: the rules, then your mistakes.").
 
-[The rules, as short as they can be while still complete:
- tables for comparisons, one-line formulas, the order of steps.]
-
+## Block 1: Topic                 ← one H2 per block (or per chapter, for a block-free topic)
+### [concept subsections]
 ### Your mistakes and reminders
-- ❌ The mistake, then the correct rule. e.g. "Put the write-off through bad debt expense. A write-off is Dr Allowance / Cr A/R: no expense, net receivables unchanged."
-- ⚠️ A habit to fix. e.g. "Conclusions missing the effect on the user."
-- ✅ Something that was hard and is now solid. e.g. "Bank rec perfect, including ignoring last month's cleared cheque."
+
+## Block 2A: Topic                ← blocks with parts get their own sections (2A, 2B)
+…
+## Case writing: the memo format  ← cross-cutting skills get their own section
+### Tips from the course team     ← advice from tutorials or lectures about the exam
+### Your mistakes and reminders
+
+## Practice sets: your mistakes    ← added once practice sets start
+### Set 1: Topic (MCQ 6/8)
+…
 ```
 
-## Writing rules
+## Inside one block's section
 
-- **Detailed but not long.** Enough that the student can relearn the point from the note alone; no padding.
-- **State the rule, not just the slip.** "Copied 75,000 as 45,000" is useless alone; add "re-read the numbers before you start".
-- **Use the student's own classification.** If they say a miss was careless, record it as careless (with the habit that prevents it); if conceptual, record the concept.
-- **Keep the worked numbers** that make the rule concrete (e.g. "8,000 → 31,000: the change is 23,000").
-- **Tables** for pairs the student mixes up.
-- **Tips from the course team** (tutorial or lecture advice about the exam) get their own short section.
-- Practice-set mistakes go under a "Practice sets: your mistakes" heading, one subsection per set, with the MCQ score.
+Each block's section is a compact version of the lesson, written so the student could relearn the topic from it alone. Use whichever of these subsections the topic needs, in roughly this order:
+
+1. **The idea / why it exists.** Two or three sentences on the purpose behind the rules, because the student learns why first. ("Profit isn't cash; the statement explains the change in cash by sorting every movement into operating, investing and financing.")
+2. **The rules**, each under a short H3 named for what it covers ("The accounts", "The entries", "Ownership in transit", "The formulas", "Classification"). Put anything with a shape in a **table**: entries with their debits and credits, a formula next to what it means, a comparison of two methods or frameworks.
+3. **A one-line memory hook in bold** for each rule the student found hard, in plain words. From the original:
+   - "**The cheat sheet:** whoever doesn't know about an item records it; whoever made the mistake fixes it."
+   - "**The tank:** the allowance is a tank; bad debt expense is what you pour in to refill it."
+   - "**Sales → add on. Receivables → adjust to.**"
+   - "**Received → investing, paid → financing. ASPE: all operating except dividends paid.**"
+4. **A short worked example** with small numbers when the method has steps (an LCNRV example as Step 1 … Step 5, a bucket with its numbers, a course example like "Amon Ltd.: 5 @ 65, then 10 @ 74…"). Keep the numbers; they make the rule concrete.
+5. **A procedure or checklist** (an ordered list) when the topic is a process: the steps of a bank reconciliation, the order of a cash flow statement, a method checklist.
+6. **How to answer the discussion or case version**, when the exam asks for judgment: e.g. "Which company is better?" → describe each one's strategy → compare on more than one measure → take a position → say what extra information you'd want. Include any ethics angle (e.g. the big-bath allowance).
+7. **Your mistakes and reminders** (always last, see below).
+8. Optionally, a **quick check** line with the key answers from the block's practice problem, so the student can verify a redo.
+
+## "Your mistakes and reminders"
+
+Every block and every practice set ends with this list. Each line starts with a mark:
+
+- ❌ **a real mistake**: what went wrong, then the correct rule. e.g. "❌ Put the write-off through bad debt expense. A write-off is Dr Allowance / Cr A/R: no expense, and net receivables don't change."
+- ⚠️ **a habit or a half-right answer**: e.g. "⚠️ Conclusions missing the effect on the user. Every conclusion: action + statement effect + user effect."
+- ✅ **something that was hard and is now solid**: e.g. "✅ Bank rec perfect, including ignoring last month's cleared cheque." These matter too: they show progress and tell the student what not to reread.
+
+Rules for the list:
+
+- **State the rule, not just the slip.** "Copied 75,000 as 45,000" alone is useless; add "re-read the numbers before starting; method was right".
+- **Use the student's own call** on careless vs conceptual. Careless gets the habit that prevents it; conceptual gets the concept.
+- **Keep the numbers** from the problem when they make the point ("8,000 → 31,000: the change is 23,000, not 31,000").
+- **One line per mistake**, two at most. No paragraphs.
+
+## Practice-set sections
+
+Under "Practice sets: your mistakes", one H3 per set with the **MCQ score in the heading** ("Set 2: Ch 6 Cash and Receivables (MCQ 4/8)"), then the same ❌ / ⚠️ / ✅ bullets covering the MCQs, the short answer and the case. Name the trap behind each wrong MCQ ("used the 2% of sales from the other method").
+
+## Style
+
+- **Detailed but not long.** The student asked for notes that are complete enough to study from but quick to reread. Cut anything that doesn't help on the exam.
+- **Bold the key phrase** of each rule so the page can be skimmed.
+- **Tables for comparisons, ordered lists for procedures, bullets for parallel points.** Short sentences.
+- **Link to the content tab** where the rule is worked in full, when useful.
+- **Tailor to the course.** For a conceptual course, the "rules" are frameworks, definitions and how to apply them, and the worked examples are short scenarios; for a quantitative course, entries, formulas and calculations.

@@ -69,7 +69,7 @@ Create one study doc as a Claude Doc with **real, separate tabs**: each section 
 1. **Lesson in paragraphs.** Long, flowing, plain-language paragraphs meant to be listened to. Start with the question the topic answers and why anyone cares, then build each idea on the running example, tracing every number. End with a short **recap to say out loud** and **2–3 quick check questions**.
 2. **Worked examples in the chat.** Several variations, each one showing a different pattern or trap. Use the instructor's own slide examples when they exist. Don't send the student off to read a tab alone; walk it in the chat.
 3. **Practice with the course's own problems.** Pick the assigned or end-of-chapter problems that fit the block (e.g. AP6-5A, AP7-2A), typed and marked line by line (Step 6). If a problem's text is unreadable, swap in a similar one or write a short drill. When the student asks to recall rather than relearn, end the worked examples with a few self-check questions with hidden answers instead.
-4. **Notes.** Add the block to Exam Notes with the mistakes from this block.
+4. **Notes.** Straight after marking, without being asked, add the block's section to the Exam Notes tab: the idea, the rules (tables), bold memory hooks, a short worked example, then "Your mistakes and reminders" (❌ / ⚠️ / ✅). Follow `references/exam-notes.md` exactly; it's the format the student asked for.
 
 Block practice is for **learning** the topic, so it uses the course's problems and quick check questions. **No exam-style MCQ sets or practice cases during the blocks.** Those come in Step 5, only after every block has been taught and reviewed.
 
@@ -107,7 +107,7 @@ Casual and direct, like a sharp friend who knows the course. Be honest about wha
 
 - `references/study-doc.md`: how the original study doc was built (the running example, where it comes from, the tabs, Start Here). Read before creating the doc.
 - `references/schedule-format.md`: the exact Study Schedule layout and when it's written and changed. Read before writing any schedule.
-- `references/exam-notes.md`: how to write Exam Notes entries and mistake lists. Read before the first notes entry.
+- `references/exam-notes.md`: exactly how the student likes Exam Notes built (when to write them, the layout, what goes in each block's section, the memory hooks, the ❌ / ⚠️ / ✅ mistake lists). Read before the first notes entry.
 - `references/practice-design.md`: the thinking behind practice sets (match the exam, why MCQ then short answer then case, every number on purpose, aim at past mistakes). Read before writing the first set for a course.
 - `references/mcq-rules.md`: the student's MCQ rules and how to build the quiz card. Read before every MCQ set.
 - `references/case-writing.md`: the memo format, how to build and mark cases. Read before teaching or setting any case.
