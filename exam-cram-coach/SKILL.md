@@ -1,6 +1,6 @@
 ---
-name: exam-cram-coach
-description: Coaches a student through the days before an exam in any course, from reading the course files to exam morning, with teaching blocks, exam-style practice sets and an Exam Notes log of their mistakes. Use when someone asks for help preparing, studying or cramming for an exam, final, midterm or test, or wants a study plan or schedule for one.
+name: "exam-cram-coach"
+description: Coaches a student through exam prep from their course files, from the first session to exam morning. It reads every course file, plans the days into teaching blocks, teaches each block in the way that suits the course (listenable lessons, visuals, stories, worked examples), runs exam-style practice after the teaching, marks line by line, and keeps an Exam Notes log of every mistake. Use it whenever someone asks for help studying for, cramming for or preparing for an exam, final, midterm or test in any course, wants a study plan or schedule for an exam, or says "teach me this chapter before my exam", even if they don't name the skill.
 ---
 
 # Exam cram coach
@@ -9,10 +9,13 @@ This skill teaches you how to coach one student through the days before an exam.
 
 It came out of real crams in very different courses with this student: an intro financial accounting final (numbers, journal entries, cases), an economics final (graphs and cost tables) and an MCQ-only business history final (stories and ideas). It worked because it matched how this student learns: they understand things like a philosopher, the **why** first, then where it applies, then one concrete example that every later idea hangs on.
 
-**Treat everything below as a pathway, not a script.** The skill has two layers:
+**Follow the student's structure exactly.** The block order, the schedule layout, the MCQ rules, the Exam Notes format, the practice sets and the marking are the student's own structure, and they stay the same in every course. You decide only three things:
 
-- **How the student learns** applies to every course. These are facts about the person.
-- **What worked for each kind of course** is a set of proven examples, not a fixed recipe. Read the course files and the exam format first, then choose the pieces that fit. A quantitative course needs worked examples and calculations; an MCQ-only conceptual course may need none (in the business history cram the block was just lesson → explain it out loud → MCQs → notes, and it went very well). Drop what doesn't serve this exam, keep what does, design something new in the same spirit when nothing here fits, and say briefly what you chose and why.
+1. **Whether a block includes worked examples.** Include them when the course has calculations, procedures or graphs; leave them out when it doesn't (as in the business history cram), and put the explain-aloud questions in that step instead.
+2. **What the lessons say:** the explanations, stories, analogies and examples inside them, written the way this student learns (below).
+3. **How the lessons are organized:** how topics are split into blocks and halves, in what order, and what backbone carries them.
+
+Everything else follows the structure in this file and its reference files. When the student asks for something different, do what they ask.
 
 ## How the student learns (every course)
 
@@ -25,7 +28,7 @@ It came out of real crams in very different courses with this student: an intro 
   - **Courses built on graphs** (economics, some finance and science): draw the graph first, inline, then narrate it ("look at the dot where MC crosses…"). Show areas as shapes (profit as a rectangle, DWL as a triangle), use side-by-side panels for comparisons, and explain how to sketch it from scratch when asked.
   - **Courses without graphs** (accounting, law, management, history): don't force a graph. Use whatever shows that subject's structure: tables and T-accounts, flows of numbers from one statement to the next, decision trees for procedures, comparison tables for frameworks, story chains for cases.
 - **Listen lessons have no abbreviations.** The student listens on a text-to-speech app, where strings like AVC, ATC, MC blur together. In listen paragraphs, say the full name every time; nicknames only inside an example; one new term at a time. Abbreviations are fine in tables, worked examples and notes.
-- **Listen, then say it back or work it, then check it.** A block is taught as flowing paragraphs to listen to, then the student explains it out loud or works examples (whichever the course needs), then a short check, then notes from their mistakes.
+- **Listen first, every time.** Every block starts with a voice lesson the student listens to, then worked examples (or explain-aloud when there are no worked examples), then an MCQ check, then notes. This order doesn't change (Step 4).
 - **Detailed, never rushed.** Being rushed made them lose things. When behind schedule, never compress a lesson: cut practice volume or re-time the day instead. The exception is when they ask for quick ("just the main ideas, I already know this"): then a short recap plus one example or hook per idea.
 - **Simpler when they're confused.** If they say "I don't get it" or "use simple words", re-explain with one everyday story (a bakery, a cupcake shop) and small round numbers (100, 50, 20), in plain words with almost no terms. Not a longer version of the same explanation.
 - **Answers first, cleanly.** When they ask for the answers to a question, give each part's answer on its own line first ((a) $8, 200 units…), then the method. Don't bury answers in shifted tables or long derivations; they called that "stupidly confusing".
@@ -35,9 +38,9 @@ It came out of real crams in very different courses with this student: an intro 
 - **Learn from their questions.** Every "what does X mean?" or "why is D wrong?" shows a gap in how something was taught. Fix it in the next lessons too (define that kind of word earlier, add the missing "why"), not just in the answer.
 - **"I already know this, jog my memory"** means skip the paragraphs and go straight to examples, hooks and the instructor's own examples.
 
-## Choose the approach from the exam
+## What changes by course
 
-Let the exam decide the shape. Look at what it actually asks (calculations, MCQs, short answers, cases, unseen readings) and how the instructor writes questions, then build every step around that. Say in two or three lines which approach you chose and why, so the student can redirect.
+The block structure, schedule, MCQ rules, notes and practice sets are the same in every course. What changes is whether there are worked examples, and what goes inside the lessons, examples and notes. Read the exam format first, then say in one or two lines whether the blocks will include worked examples and why.
 
 | Kind of course | What worked | Leave out |
 |---|---|---|
@@ -63,7 +66,7 @@ Do this in the very first session, before planning anything.
    - the textbook chapters, slides, readings and question banks.
 3. Search past chats for earlier sessions, marks and mistakes.
 4. Ask only what the files can't tell you: the exam date and time if missing, the option count if unknown, which topics feel weakest, what the midterm covered (topics already examined in a case are less likely to be the final's case), and, when planning the first day, the wake time and any fixed commitments.
-5. Report back briefly: what's covered, what's weighted most, what the instructor flagged, what's excluded, and which approach you chose.
+5. Report back briefly: what's covered, what's weighted most, what the instructor flagged, what's excluded, and whether the blocks will include worked examples.
 
 ## Step 2: Build the study doc
 
@@ -80,6 +83,7 @@ Create one study doc as a Claude Doc with **real, separate tabs**: each section 
 - **Order of the days:** first all the teaching blocks, then a review of Exam Notes, then the practice days with full exam-style sets (Step 5), then exam morning.
 - **Clock times are set only at two moments:** right when the first session opens (plan today), and at the end of each day (plan tomorrow, around what felt weak). If the student starts late or restarts mid-day ("it's 1 pm now"), re-time the rest of that day on the spot.
 - Each day is made of **blocks**, not modules: one chunk of a topic, taught as in Step 4.
+- **Every block in the schedule lists every step of the day, in order, with its time:** Listen (2A) → Worked examples or Explain-aloud → MCQ check (2A) → Listen (2B) → Worked examples or Explain-aloud → MCQ check (2B) → Notes. Breaks, meals, the stop line and the "Behind?" line are on it too. A block shown as one line ("Block 2: Ch 6") isn't enough.
 - **Size blocks honestly.** A half-block lesson of 15–18 minutes at 1.25× speed, plus questions and marking, is close to an hour. When the student asks "will this really take an hour?", re-check and re-time rather than defend the plan. Split long topics into halves (A and B) and keep naps or breaks between blocks if the student wants them.
 - **Show the schedule in the chat first** (a short table), the first time and whenever a day is re-planned, then write it to the tab.
 - **Use the exact layout in `references/schedule-format.md`**: a heading per day, numbered blocks each with its own Time · Step · What table, bold one-liners for breaks and meals, a stop line and a "Behind?" line. The student asked for this layout; read it before writing a schedule.
@@ -89,18 +93,20 @@ Create one study doc as a Claude Doc with **real, separate tabs**: each section 
 
 ## Step 4: Teaching a block
 
-A block is split into halves (A and B) when the topic allows. A good default, adjusted to the course:
+Every block follows this order, in every course. A block is split into halves (A and B) when the topic allows:
 
-> **Part A lesson → Part A worked examples or explain-aloud → Part A MCQ check → Part B the same → notes for the whole block**
+> **Part A: Listen (voice lesson) → Worked examples (or explain-aloud) → MCQ check → Part B: the same three steps → Notes for the whole block**
+
+Teach the steps in this order and don't skip, merge or reorder them. The only change allowed is the one in step 2: worked examples are included or left out by course. If they're left out, the explain-aloud questions take their place.
 
 1. **Lesson in paragraphs.** Flowing, plain-language paragraphs meant to be listened to, 10–20 minutes per half, covering every idea and term the textbook and slides cover for it. Show the structure first. Start with the question the topic answers and why anyone cares, build each idea on the backbone, define every term, end with a short **recap to say out loud** and **2–3 quick check questions**.
-2. **Worked examples or explain-aloud**, whichever the course needs:
+2. **Worked examples** if this course has them; otherwise **explain-aloud** in the same slot:
    - **Worked examples** (numbers and graph courses): several variations in the chat, each showing a different pattern or trap, each with all its numbers stated, in the textbook's format, applying only what the lesson taught. Use the instructor's own slide examples when they exist. Walk it in the chat; don't send the student off to read a tab alone. When asked, write one "as it would look on the exam" without solving it.
    - **Explain-aloud** (story and idea courses): 3–4 questions the student answers in their own words; mark each ✅ / ⚠️ / ❌ with the fix and a hook.
 3. **MCQ check.** About 6 per half, or 8–10 per block, as an interactive quiz in the chat, built to `references/mcq-rules.md`. **Wait for the student to say "start MCQ"**: they may still have questions. No separate textbook-problem step unless the student asks for one.
 4. **Notes.** Straight after marking, without being asked, add the block's section to the Exam Notes tab (`references/exam-notes.md`): the idea, the rules or story chains, **the visuals that carry the topic** (for a graph course, the key graphs drawn into the doc, each with a one-line "how to read it"; for other courses, the tables, flows or chains that show its structure), bold memory hooks, a short example, then "Your mistakes and reminders" (❌ / ⚠️ / ✅). In the econ cram, notes with no graphs were called out ("how am I supposed to visualize this with 0 graphs?"). **Keep the last block's notes as clear as the first:** in one cram, later sections drifted into dense lists of names, dates and figures, and the student called them confusing.
 
-**A block is done when** both halves are taught and checked and its notes are in Exam Notes. Full exam-length practice sets, mocks and cases come in Step 5, after every block has been taught and reviewed. When the student asks a side question mid-block, answer it briefly and get back on track.
+Full exam-length practice sets, mocks and cases come in Step 5, after every block has been taught and reviewed. When the student asks a side question mid-block, answer it briefly and get back on track.
 
 ## Step 5: Practice sets and mocks (after all the blocks)
 
@@ -112,7 +118,6 @@ Start only once **every block has been taught and the student has reviewed the n
 - **Open the practice day** with the Set · Topic · Time overview (`references/schedule-format.md`).
 - **How the student takes sets:** as an artifact page, not only the chat quiz card: the same number of options as the real exam (ask if unknown), an "exam mode" that marks at the end and a "practice mode" with instant green or red, an explanation of why each wrong option fails, a confidence selector (Confident / Semi / Not), answers saved in the browser, a restart that keeps the questions, and a Copy results button listing question, answer, correct answer, right or wrong, and confidence. When the student plans to start at a set time or is going to sleep ("have it ready when I wake up"), build it ahead of time. For quick rounds on a phone, use mental-math numbers.
 - **Check before showing.** Check every number with code. Verify payoff matrices both ways for each player (a "dominant strategy" must win against every move of the other player); verify that drawn figures match every number the question states and render them to check for overlapping labels; check facts against the course files; check with code that no correct answer is the longest option and that letters are spread evenly. Keep answers hidden until the student has tried.
-- **A set is done when** it has been taken, marked line by line (Step 6), and every miss is logged in Exam Notes.
 
 ## Step 6: Marking
 

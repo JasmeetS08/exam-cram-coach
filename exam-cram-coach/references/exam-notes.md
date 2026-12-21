@@ -1,6 +1,6 @@
 # Exam Notes
 
-Exam Notes is its own tab in the study doc, placed near the top (right after Start Here and Study Schedule), because it's the tab the student rereads most: during review, the last evening, and exam morning. In the original cram it replaced an earlier "Cheat Sheet" tab, and notes the student had asked for inside a content tab were moved here, so that **everything to reread lives in one place**. Keep it that way: notes go in this tab, not in the content tabs, so the student has one place to reread.
+Exam Notes is its own tab in the study doc, placed near the top (right after Start Here and Study Schedule), because it's the tab the student rereads most: during review, the last evening, and exam morning. In the original cram it replaced an earlier "Cheat Sheet" tab, and notes the student had asked for inside a content tab were moved here, so that **everything to reread lives in one place**. Keep it that way: never scatter notes into the content tabs.
 
 ## When to write it
 
@@ -46,7 +46,7 @@ Each block's section is a compact version of the lesson, written so the student 
 6. **A procedure or checklist** (an ordered list) when the topic is a process: the steps of a bank reconciliation, the order of a cash flow statement, a method checklist.
 7. **How to answer the discussion or case version**, when the exam asks for judgment: e.g. "Which company is better?" → describe each one's strategy → compare on more than one measure → take a position → say what extra information you'd want. Include any ethics angle (e.g. the big-bath allowance).
 8. **Your mistakes and reminders** (always last, see below).
-9. Optionally, a **quick check** line with the key answers from the block's check, so the student can verify a redo.
+9. Optionally, a **quick check** line with the key answers from the block check, so the student can verify a redo.
 
 ## "Your mistakes and reminders"
 

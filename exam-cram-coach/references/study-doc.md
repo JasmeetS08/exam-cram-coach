@@ -1,6 +1,6 @@
 # The study doc
 
-The study doc is the student's home base, and in the original cram it was the single most useful thing built. It was a Claude Doc called "Maya's Bikes Ltd. — One Company, All of Accounting (Ch 1–7)": one fictional bike shop followed through one full year, with every topic in the course happening to that one business. This file explains exactly how it was built, so the next one can be just as good.
+The study doc is the student's home base, and in the original cram it was the single most useful thing built. It was a Claude Doc called "Maya's Bikes Ltd. — One Company, All of Accounting (Ch 1–7)": one fictional bike shop followed through one full year, with every topic in the course happening to that one business. This file explains exactly how it was built, so the next one can be just as good. Read all of it before creating the doc.
 
 This file describes the running-example doc that worked for a numbers course. For graph, conceptual or fact-based courses, keep the same tabs, layout and care, but choose the backbone that fits (see "Tailor it to the subject" at the end).
 

@@ -7,7 +7,7 @@ This is the exact layout the student liked. Keep it, adapting only the content.
 1. **Title**: "Study Schedule: [exam name]".
 2. **The exam in one paragraph**: date (as a date chip) and time, length, closed or open book, how it's written (paper, laptop), its parts (e.g. multiple choice, 4–6 short answers and a case), what it covers, and anything the instructor ruled out.
 3. **The method in one line**, bold, matching the block structure for this course (e.g. "lesson → examples or explain-aloud → MCQ check → notes from your mistakes"), plus how to start a block ("message Claude the block name, e.g. 'Start 1A'").
-4. **Days already done**, each collapsed to **one bold line**: "**Sunday, Dec 13: done.** Ch 6, Ch 7 and Ch 5 covered; notes are in Exam Notes." The tab only shows what's still ahead.
+4. **Days already done**, each collapsed to **one bold line**: "**Sunday, Dec 13: done.** Ch 6, Ch 7 and Ch 5 covered; notes are in Exam Notes." Never leave a finished day's full timetable on the tab.
 5. **Today** (and tomorrow, once planned), in full detail, as below.
 6. **Remaining days** as short topic outlines (no clock times yet).
 7. **Exam day**: a short timed list ending with the exam itself.
@@ -45,7 +45,7 @@ This is the exact layout the student liked. Keep it, adapting only the content.
 
 **10:25 pm · Done. Sleep by 11:00.**
 
-Behind? Cut X first, then shorten Y. Keep the mistake review.
+Behind? Cut X first, then shorten Y. Never skip the mistake review.
 ```
 
 The details that matter:
@@ -64,16 +64,16 @@ The details that matter:
   | 11:10–11:25 | Notes | Mistakes from the whole block |
 
   Use as many parts as the topic needs (A, B, C…); keep it to one part when the topic is one idea.
-- **Steps follow the block structure** (SKILL.md, Step 4): Listen (with a lesson ID like 2A, 2B) → Examples or Explain-aloud (naming the tab, linked) → Check (naming what it is) → Notes. Practice-set blocks use Timed set → Marking → Notes; a case block uses Timed case → Marking.
+- **Every block lists all of its steps, each on its own row, in the fixed order** (SKILL.md, Step 4): Listen (with a lesson ID like 2A, 2B) → Worked examples or Explain-aloud (naming the tab, linked) → MCQ check (naming what it is) → the same for Part B → Notes. Leave out the worked-examples row only for a course without worked examples, and put the explain-aloud row there instead. Practice-set blocks use Timed set → Marking → Notes; a case block uses Timed case → Marking.
 - **The "What" column is specific**: the actual topics of the lesson, the actual tab, the actual check or problem numbers. "Practice" alone is useless.
 - **Everything that isn't a block gets its own bold one-liner** with its time: breaks, meals, meetings, wake-up routine, a quick reset.
 - **A bold stop line** at the end with the sleep time.
-- **A "Behind?" line** naming what to cut first. The mistake review stays, because it's what the student rereads before the exam.
+- **A "Behind?" line** naming what to cut first. The mistake review is never cut.
 - Clock times assume the student's real pace: lessons 10–20 minutes per part, examples 10–20, MCQ check 10–15 per half, notes 10, breaks 10–15, meals 30–45.
 
 ## Practice days: the set overview
 
-The days run in this order: all the teaching blocks first (each with its short MCQ checks), then a review block on Exam Notes, then practice days with full exam-style sets, then exam morning. Full sets and practice cases come after the teaching days, once everything has been learned once.
+The days run in this order: all the teaching blocks first (each with its short MCQ checks), then a review block on Exam Notes, then practice days with full exam-style sets, then exam morning. Full sets and practice cases never go inside the teaching days.
 
 Once teaching and review are done (usually the last day or two), the day becomes a run of practice sets, one per topic group. Before the first set, show a short overview table in the chat, then put the same plan on the Schedule tab:
 
