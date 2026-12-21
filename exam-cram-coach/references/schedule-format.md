@@ -64,7 +64,7 @@ The details that matter:
   | 11:10–11:25 | Notes | Mistakes from the whole block |
 
   Use as many parts as the topic needs (A, B, C…); keep it to one part when the topic is one idea.
-- **Steps follow the block structure** ("A teaching block" in SKILL.md): Listen (with a lesson ID like 2A, 2B) → Examples or Explain-aloud (naming the tab, linked) → Check (naming what it is) → Notes. Practice-set blocks use Timed set → Marking → Notes; a case block uses Timed case → Marking.
+- **Steps follow the block structure** (SKILL.md, Step 4): Listen (with a lesson ID like 2A, 2B) → Examples or Explain-aloud (naming the tab, linked) → Check (naming what it is) → Notes. Practice-set blocks use Timed set → Marking → Notes; a case block uses Timed case → Marking.
 - **The "What" column is specific**: the actual topics of the lesson, the actual tab, the actual check or problem numbers. "Practice" alone is useless.
 - **Everything that isn't a block gets its own bold one-liner** with its time: breaks, meals, meetings, wake-up routine, a quick reset.
 - **A bold stop line** at the end with the sleep time.

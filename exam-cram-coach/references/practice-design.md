@@ -1,70 +1,52 @@
-# Practice sets and mocks
+# Designing practice sets
 
-Practice sets come after every teaching block has been taught and the student has reviewed Exam Notes. During the blocks, the student does only the short checks inside each block; the sets here are the full rehearsal that comes after, because a rehearsal only works once everything has been learned once.
+**When:** only after every teaching block is done and the student has reviewed Exam Notes. During the blocks, the student only does the short block check (SKILL.md, Step 4); the sets below are the full rehearsal that comes after.
 
-**A set is done when** it has been taken, marked line by line, and every miss is logged in Exam Notes.
+The practice sets were where the original cram really paid off. This file explains the thinking behind them, so a new set for a new course can be built just as carefully. Read it before writing the first set for a course.
 
 ## Start from the exam, not the chapter
 
-A practice set is a small rehearsal of the real exam, so copy the real exam. Before the first set for a course, study the exam details doc, any past exam or midterm, the rubric and what the instructor and TAs said, then show the student a short table of what you found:
+A practice set is a small rehearsal of the real exam. Before writing one, look at what the exam actually contains (the exam details doc, past exams, the rubric, what the instructor and TAs said) and copy that.
 
-- **the kinds of questions**: figure, table, numbers in the stem, pure concept, unseen reading;
-- **the formats**: two-blank fill-ins, "which quotation", "which is incorrect", named-people scenarios, lettered areas on figures;
-- **the option count** (4 or 5) and how hard each step is.
+- **Match the parts.** In the original course, the exam was multiple choice, 4–6 short answers and a case, so every set had an MCQ part, a short-answer part and a case part. If an exam has no case, drop it and put in whatever it does have: an essay, long-answer problems, a data question, a diagram to draw.
+- **Match the weighting and the style.** If short answers are worth most of the marks, give them the most time. If the instructor's questions always end with "what's the effect on the ratio?", end yours that way too. If past exams reuse one scenario for several parts, do that.
+- **Match what's likely.** Weight the topics the course team flagged. Skip formats the exam has ruled out (e.g. "you won't prepare the direct method"), and don't set a case on the topic that was already the midterm's case.
 
-Then mirror that mix, format and difficulty. Use figures only as much as the real exam does. Weight topics the course team flagged. Leave out formats the exam has ruled out (e.g. "you won't prepare the direct method"), and set cases only on topics that weren't the midterm's case.
+## As many parts as the exam has, sized like the exam
 
-## One part per kind of question, sized like the exam
+A set has one **part per kind of question on the exam**, labelled Part A, Part B, Part C… in the order the student should do them. The number of parts and the number of questions in each come from the exam itself:
 
-A set has one **part per kind of question on the exam**, labelled Part A, Part B, Part C… in the order the student should do them:
+- **Exam is MCQ, short answers and a case** → three parts: A (MCQ quiz), B (calculation or short answer), C (mini case).
+- **Exam is only MCQ** → the set is **only MCQ**, and a lot more of them: 20–30 per set instead of 8–10, so the practice volume matches what the exam demands. No calculations or cases the exam won't ask for.
+- **Exam is only a case or only essays** → the set is cases or essays: e.g. Part A a full timed case, Part B a second, shorter one aimed at last time's mistakes.
+- **Exam has other formats** (data interpretation, diagrams, problem sets, oral questions) → a part for each, in the exam's proportions.
+- **Weight by marks.** If MCQs are 50% of the exam and short answers 30%, the set spends roughly that share of its time on each.
 
-- **MCQ, short answers and a case** → A (MCQs), B (calculation or short answer), C (mini case in the course's format, see `case-writing.md`).
-- **Only MCQ** → only MCQs, 20–30 per set, so the volume matches the exam.
-- **Only a case or only essays** → cases or essays, e.g. A a full timed case, B a shorter one aimed at last time's mistakes.
-- **Other formats** (unseen readings, data, diagrams, problem sets) → a part for each, in the exam's proportions. For unseen readings, write original passages of the same length on course themes, with the same number of questions.
-- **Time follows marks.** If MCQs are 50% of the exam and short answers 30%, the set spends roughly that share of its time on each.
+Present each set the same way: one line saying what's in it, then **Part A** (MCQs on an artifact page, see `mcq-rules.md`), then **Part B**, **Part C** and so on, each with a time guide, typed answers posted back for marking.
 
-Present each set the same way: one line saying what's in it, then each part with a time guide. Typed answers come back to the chat for marking.
+## Why the parts go in this order
 
-**Why this order:** MCQs first, because they're quick, cover the most ground and show which ideas are shaky before a long problem. Short answers second, because they test whether the student can do the steps from a blank page; build in parts that carry forward, since that's where real exams catch people. Case or long answer last, because it uses everything before it, and the student was advised to do it last on the exam.
+Each part tests a different skill, and the order warms the student up.
 
-## Mocks
-
-When the student asks for a mock, build the real exam in miniature: the same number of questions, the same sections (e.g. two unseen ~500-word readings with 5 questions each, then mixed MCQs), the same option count and a matching timer. Reshape it quickly when asked: drop a section they've done, change the option count, write a fresh set on ideas not yet tested. When the student is going to sleep or plans to start at a set time ("have it ready when I wake up"), build it ahead of time.
-
-## How the student takes MCQ sets
-
-On an artifact page, because the chat card is too small for a full set and can't save progress:
-
-- the same number of options as the real exam (ask if it isn't known);
-- an **exam mode** that marks at the end, and a **practice mode** with instant green or red;
-- an explanation of why each wrong option fails;
-- a confidence selector (Confident / Semi / Not) on every question;
-- answers saved in the browser, and a restart that keeps the questions;
-- a **Copy results** button listing question, their answer, correct answer, right or wrong, and confidence, so they can paste results back for marking.
-
-For quick rounds on a phone, use numbers that work in your head.
+1. **MCQs first.** They're quick, cover the most ground, and expose which concepts are shaky before the student spends 30 minutes on a long problem. Test-bank style with traps (see `mcq-rules.md`), because that's how marks get lost on the real thing: knowing the idea but falling for a close distractor.
+2. **Short answer or calculation second.** This tests method: can the student actually do the steps from a blank page? Build in parts that carry forward, so an early answer feeds a later part (the reconciliation entries change the receivable that the allowance is based on). That's where real exams catch people.
+3. **Case or long answer last.** This tests judgment and writing: spotting the issues, putting numbers on them, saying what they mean for the reader. It comes last because it uses everything before it, and because the student was advised to do it last on the exam.
 
 ## Build every question on purpose
 
-- **New scenarios.** Write fresh examples for practice; reused lecture or textbook examples let the student remember the answer instead of working it out. (Worked examples during teaching should use the instructor's own examples; practice is different.)
-- **Every number has a job.** Each given figure is either needed or a deliberate distractor that belongs to a different step (a 2% of sales figure in an aging question, common dividends in a free cash flow question).
-- **Aim at the student's mistakes.** Read Exam Notes before writing a set and test the exact things they got wrong.
-- **The exam's difficulty, with a few a notch harder,** so the practice is honest and the exam feels manageable.
-- **One problem per fact** in cases. A numbered fact with two hidden issues isn't how exams are built, and it muddles the marking.
-
-## Check before showing
-
-A wrong question wastes the student's time and trust, so check each set before it goes out:
-
-- Numbers: build the answer first, then the question, and check with code that everything ties (balance sheets balance, sections add to the target, a ratio crosses the threshold when it's meant to).
-- Game theory: check each payoff matrix for both players; a "dominant strategy" has to win against every move of the other player.
-- Figures: check that each curve passes through the points the question states and tangencies sit where claimed; render it and look for overlapping labels.
-- Facts: check every date, name and claim against the course files, not general knowledge.
-- Options: check with code that no correct answer is the longest option and that the letters are spread evenly.
-
-Keep the answers hidden until the student has tried.
+- **New scenarios, every time.** Never reuse lecture or textbook examples for practice; the student may remember the answer rather than work it out.
+- **Every number has a job.** Each given figure is either needed, or a deliberate distractor that belongs to a different step (a 2% of sales figure in an aging question, common dividends in a free cash flow question). Nothing is there by accident.
+- **Aim at the student's mistakes.** Read Exam Notes before writing a set and build questions that test the exact things they got wrong earlier. That's how a mistake becomes a habit fixed.
+- **Make it tie.** For numeric questions, build the answer first, then the question, and check with code that everything reconciles (balance sheets balance, sections add to the target, a ratio crosses the threshold when it's meant to). A question that doesn't tie wastes the student's time.
+- **One problem per fact** in cases. A numbered fact with two hidden issues isn't how exams are built, and it confuses the marking.
+- **The exam's difficulty, with a few a notch harder.** Match the real exam's style and level so the practice is honest, and make a few questions slightly harder so the exam feels manageable.
+- **Fact questions are checked against the course files.** For a history-like course, every date, name and agreement in a question and its answer must match the slides or textbook, not general knowledge.
 
 ## Size and pace
 
-Scale each set to the time left. A full three-part set takes about an hour with marking; near the exam, shorten it rather than skip it. Let the student steer: if they say "no case for this one", "simpler numbers" or "that topic won't be on the case", adjust the set.
+- Scale each set to the time left. A full set (8–10 MCQs, one calculation, one mini case) takes about an hour with marking. Near the exam, shorten it rather than skip it.
+- Let the student steer. If they say "no case for this one", "simpler numbers" or "that topic won't be on the case", believe them and adjust the set.
+
+## After each set
+
+Mark it straight away, line by line. Ask which MCQs they missed and whether each was careless or conceptual. Careless gets the main idea in a line or two; conceptual gets a full re-teach (SKILL.md, Step 6). Log everything to Exam Notes before moving on. The set isn't finished until the notes are written, because the notes are what the student rereads before the exam.
