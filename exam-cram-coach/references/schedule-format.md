@@ -6,8 +6,8 @@ This is the exact layout the student liked. Keep it, adapting only the content.
 
 1. **Title**: "Study Schedule: [exam name]".
 2. **The exam in one paragraph**: date (as a date chip) and time, length, closed or open book, how it's written (paper, laptop), its parts (e.g. multiple choice, 4–6 short answers and a case), what it covers, and anything the instructor ruled out.
-3. **The method in one line**, bold: "listen to the why → worked example → practice → notes from your mistakes", plus how to start a block ("message Claude the block name, e.g. 'Start 1A'").
-4. **Days already done**, each collapsed to **one bold line**: "**Sunday, Dec 13: done.** Ch 6, Ch 7 and Ch 5 covered; notes are in Exam Notes." Never leave a finished day's full timetable on the tab.
+3. **The method in one line**, bold, matching the block structure for this course (e.g. "lesson → examples or explain-aloud → MCQ check → notes from your mistakes"), plus how to start a block ("message Claude the block name, e.g. 'Start 1A'").
+4. **Days already done**, each collapsed to **one bold line**: "**Sunday, Dec 13: done.** Ch 6, Ch 7 and Ch 5 covered; notes are in Exam Notes." The tab only shows what's still ahead.
 5. **Today** (and tomorrow, once planned), in full detail, as below.
 6. **Remaining days** as short topic outlines (no clock times yet).
 7. **Exam day**: a short timed list ending with the exam itself.
@@ -35,8 +35,8 @@ This is the exact layout the student liked. Keep it, adapting only the content.
 ### Block 2: Ch 4 · Revenue recognition
 | Time | Step | What |
 | … | Listen (2A) | The five-step model, unearned revenue, bundles |
-| … | Worked example | 5. Revenue Recognition (tab link) |
-| … | Practice | AP4-4B |
+| … | Examples | 5. Revenue Recognition (tab link) |
+| … | Check | 8–10 MCQs on revenue recognition |
 | … | Notes | Mistakes |
 
 **12:15–1:00 · Lunch, away from your desk**
@@ -45,34 +45,35 @@ This is the exact layout the student liked. Keep it, adapting only the content.
 
 **10:25 pm · Done. Sleep by 11:00.**
 
-Behind? Cut X first, then shorten Y. Never skip the mistake review.
+Behind? Cut X first, then shorten Y. Keep the mistake review.
 ```
 
 The details that matter:
 
 - **Blocks are numbered in order through the day** (Block 1, 2, 3 …) and each has its own heading and its own **Time · Step · What** table.
-- **A block can have parts.** When a topic has two distinct halves, split the block into A and B inside the same table, each with its own lesson and practice, and one Notes step at the end. For example, "Block 2: Ch 6 · Receivables and ratios":
+- **A block can have parts.** When a topic has two distinct halves, split the block into A and B inside the same table, each with its own lesson, examples (or explain-aloud) and MCQ check, then one Notes step at the end. For example, "Block 2: Ch 6 · Receivables and ratios":
 
   | Time | Step | What |
   | --- | --- | --- |
-  | 9:30–9:55 | Listen (2A) | Why sell on credit; allowance vs direct write-off; the 3 entries |
-  | 9:55–10:15 | Worked example | 7. Receivables, including the debit-balance trap |
-  | 10:15–11:15 | Practice | AP6-5A, AP6-7A |
-  | 11:15–11:30 | Listen (2B) | Current ratio, quick ratio, A/R turnover, collection period |
-  | 11:30–12:00 | Practice | AP6-14A |
-  | 12:00–12:15 | Notes | Mistakes from Blocks 1–2 |
+  | 9:30–9:50 | Listen (2A) | Why sell on credit; allowance vs direct write-off; the 3 entries |
+  | 9:50–10:10 | Examples | 7. Receivables, including the debit-balance trap |
+  | 10:10–10:25 | Check (2A) | 6 MCQs on the allowance |
+  | 10:25–10:40 | Listen (2B) | Current ratio, quick ratio, A/R turnover, collection period |
+  | 10:40–10:55 | Examples | Ratios worked on the running example |
+  | 10:55–11:10 | Check (2B) | 6 MCQs on the ratios |
+  | 11:10–11:25 | Notes | Mistakes from the whole block |
 
   Use as many parts as the topic needs (A, B, C…); keep it to one part when the topic is one idea.
-- **Steps follow the method**: Listen (with a lesson ID like 2A, 2B for sub-lessons) → Worked example (naming the tab, linked) → Practice (naming the exact problems or set) → Notes (mistakes). Practice-set blocks use Timed set → Marking → Notes; a case block uses Timed case → Marking.
-- **The "What" column is specific**: the actual topics of the lesson, the actual tab, the actual problem numbers. "Practice" alone is useless; "AP6-5A, AP6-7A" is useful.
+- **Steps follow the block structure** ("A teaching block" in SKILL.md): Listen (with a lesson ID like 2A, 2B) → Examples or Explain-aloud (naming the tab, linked) → Check (naming what it is) → Notes. Practice-set blocks use Timed set → Marking → Notes; a case block uses Timed case → Marking.
+- **The "What" column is specific**: the actual topics of the lesson, the actual tab, the actual check or problem numbers. "Practice" alone is useless.
 - **Everything that isn't a block gets its own bold one-liner** with its time: breaks, meals, meetings, wake-up routine, a quick reset.
 - **A bold stop line** at the end with the sleep time.
-- **A "Behind?" line** naming what to cut first. The mistake review is never cut.
-- Clock times assume the student's real pace; lessons ~20 minutes, worked examples 10–20, practice 30–60, notes 10, breaks 10–15, meals 30–45.
+- **A "Behind?" line** naming what to cut first. The mistake review stays, because it's what the student rereads before the exam.
+- Clock times assume the student's real pace: lessons 10–20 minutes per part, examples 10–20, MCQ check 10–15 per half, notes 10, breaks 10–15, meals 30–45.
 
 ## Practice days: the set overview
 
-The days run in this order: all the teaching blocks first (block practice = the course's own problems), then a review block on Exam Notes, then practice days with exam-style sets, then exam morning. Never put exam-style MCQ sets or cases inside the teaching days.
+The days run in this order: all the teaching blocks first (each with its short MCQ checks), then a review block on Exam Notes, then practice days with full exam-style sets, then exam morning. Full sets and practice cases come after the teaching days, once everything has been learned once.
 
 Once teaching and review are done (usually the last day or two), the day becomes a run of practice sets, one per topic group. Before the first set, show a short overview table in the chat, then put the same plan on the Schedule tab:
 

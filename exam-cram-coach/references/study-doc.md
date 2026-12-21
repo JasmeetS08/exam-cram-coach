@@ -1,6 +1,8 @@
 # The study doc
 
-The study doc is the student's home base, and in the original cram it was the single most useful thing built. It was a Claude Doc called "Maya's Bikes Ltd. — One Company, All of Accounting (Ch 1–7)": one fictional bike shop followed through one full year, with every topic in the course happening to that one business. This file explains exactly how it was built, so the next one can be just as good. Read all of it before creating the doc.
+The study doc is the student's home base, and in the original cram it was the single most useful thing built. It was a Claude Doc called "Maya's Bikes Ltd. — One Company, All of Accounting (Ch 1–7)": one fictional bike shop followed through one full year, with every topic in the course happening to that one business. This file explains exactly how it was built, so the next one can be just as good.
+
+This file describes the running-example doc that worked for a numbers course. For graph, conceptual or fact-based courses, keep the same tabs, layout and care, but choose the backbone that fits (see "Tailor it to the subject" at the end).
 
 ## The core idea: one example that carries everything
 
@@ -53,9 +55,13 @@ Then **practice tabs** where they help, named after the tab they support (e.g. "
 
 ## Tailor it to the subject
 
-- **Quantitative courses:** the example carries numbers end to end (statements, schedules, models), and the tabs are worked calculations.
-- **Conceptual courses** (intro business, management, marketing): the example is a company or situation followed through each framework; tabs apply each framework to it in prose and tables. Don't add calculations the course doesn't test.
-- **Mixed courses:** numbers where the course has numbers, analysis where it has analysis.
+The running example above is what worked for a numbers course. Other courses need a different backbone:
+
+- **Quantitative courses** (accounting, finance): the example carries numbers end to end (statements, schedules, models), and the tabs are worked calculations.
+- **Graph courses** (economics): the example is one market or firm followed through each model; every tab leads with its graphs, then the tables and numbers behind them.
+- **Conceptual courses** (management, marketing): the example is a company or situation followed through each framework; tabs apply each framework to it in prose and tables. Don't add calculations the course doesn't test.
+- **Story and history courses** (business history, management, policy): the backbone is usually the course's own cases and themes, in the order the course teaches them, rather than one invented example. Each tab tells its cases as chains (setup → what happened → why → why it matters for the course), defines every term in plain words, and puts look-alike ideas side by side. Dates only where the exam tests them. No worked calculations.
+- **Mixed courses:** combine what each part needs.
 
 ## Small interactive tools
 
